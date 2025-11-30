@@ -1,0 +1,51 @@
+/* src/app/poke-info/poke-info.css */
+:host {
+    display: block;
+    width: 300px;
+    padding: 25px;
+    border: 2px solid #007bff; /* Bordure bleue pour l'information */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    background-color: #f8f9fa;
+    text-align: left;
+}
+
+h3 {
+    margin: 0;
+    padding-bottom: 5px;
+    color: #343a40;
+}
+
+h3:first-child {
+    font-size: 2em;
+    text-align: center;
+    color: #007bff;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+}
+
+h3:nth-of-type(2) {
+    font-size: 1.4em;
+    margin-top: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+li {
+    background-color: #ffffff;
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border-left: 5px solid #007bff;
+    text-transform: capitalize;
+    font-weight: 500;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}

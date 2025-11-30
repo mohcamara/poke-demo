@@ -1,0 +1,7 @@
+/* src/app/app.css */
+.app {
+    text-align: center;
+    padding: 40px 20px; /* Augmenter le padding */
+    margin: 0 auto; /* Centrer le bloc principal */
+    max-width: 1200px; /* Limiter la largeur sur les grands écrans */
+}

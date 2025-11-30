@@ -1,0 +1,69 @@
+/* src/app/my-component/my-component.css */
+.component {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Aligner le formulaire et l'info en haut */
+    gap: 30px; /* Espace entre le formulaire et la carte d'information */
+    flex-wrap: wrap; /* Permettre le passage à la ligne sur les petits écrans */
+    margin-top: 20px;
+}
+
+.form {
+    width: 300px;
+    padding: 25px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Ombre plus douce */
+    background-color: #ffffff; /* Fond blanc pour le formulaire */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espace uniforme entre les éléments du formulaire */
+}
+
+/* Masquer les balises <br> pour utiliser l'espacement Flexbox */
+.form > br {
+    display: none;
+}
+
+input, select, button {
+    margin: 0;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+input[readonly] {
+    background-color: #f5f5f5;
+    color: #6c757d;
+    cursor: default;
+}
+
+select {
+    background-color: #fcfcfc;
+    cursor: pointer;
+}
+
+button {
+    background-color: #dc3545; /* Couleur Pokémon rouge */
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #c82333;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(220, 53, 69, 0.3);
+}
